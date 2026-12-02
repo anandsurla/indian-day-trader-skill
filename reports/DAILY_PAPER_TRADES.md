@@ -10,4 +10,4 @@
 ## Completed Trades
 | Stock | Side | Qty | Entry Date & Time (IST) | Entry ₹ | Exit Date & Time (IST) | Exit ₹ | Brokerage & Tax ₹ | Net P&L (Excl. Brokerage) | Reason |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **HAL.NS** (NSE) | BUY | 5 | 2026-12-02 12:52:41 IST | ₹5480 | 2026-12-02 13:07:18 IST | ₹5462.46 | -₹28.98 | **-₹116.68** | STRICT_100_INR_STOP_LOSS_EXIT |
+| **HAL.NS** (NSE) | BUY | 5 | 2026-12-02 12:52:41 IST | ₹5480 | 2026-12-02 13:07:00 IST | ₹5462.46 | -₹28.98 | **-₹116.68** | STRICT_100_INR_STOP_LOSS_EXIT |
