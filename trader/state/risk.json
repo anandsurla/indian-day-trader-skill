@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-11-11T14:33:04+05:30",
-  "date": "2026-11-11",
+  "as_of": "2026-12-02T12:52:41+05:30",
+  "date": "2026-12-02",
   "market": "INDIA_NSE_BSE",
   "currency": "INR",
   "verdict": "PASS",
@@ -11,27 +11,27 @@
     "strict_max_loss_per_trade_inr": 100,
     "strict_max_daily_loss_inr": 100,
     "realized_loss_today_inr": 0,
-    "trade_risk_at_stop_inr": 100,
-    "net_profit_after_brokerage_inr": 401.55,
-    "reward_risk_ratio": 4.3,
+    "trade_risk_at_stop_inr": 87.7,
+    "net_profit_after_brokerage_inr": 401.96,
+    "reward_risk_ratio": 4.92,
     "paper_mode": true
   },
   "reasons": [],
   "approved_order": {
-    "symbol": "CANBK.NS",
+    "symbol": "HAL.NS",
     "exchange": "NSE",
     "product": "MIS",
     "side": "BUY",
-    "qty": 200,
+    "qty": 5,
     "type": "limit",
-    "limit_price": 132.88,
+    "limit_price": 5480,
     "time_in_force": "day",
     "order_class": "bracket",
     "take_profit": {
-      "limit_price": 135.03
+      "limit_price": 5566.26
     },
     "stop_loss": {
-      "stop_price": 132.38,
+      "stop_price": 5462.46,
       "strict": true
     }
   }

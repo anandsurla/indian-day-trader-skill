@@ -1,54 +1,54 @@
 {
-  "as_of": "2026-11-11T14:33:01+05:30",
+  "as_of": "2026-12-02T12:52:41+05:30",
   "market": "INDIA_NSE_BSE",
   "exchange": "NSE",
   "currency": "INR",
-  "ticker": "CANBK.NS",
+  "ticker": "HAL.NS",
   "side": "BUY",
   "entry": {
-    "price": 132.88,
+    "price": 5480,
     "source": "trader-entry",
     "rule": "6_pillar_cpr_orb_supertrend_vwap",
-    "triggered_at_ist": "2026-11-11 14:33:01 IST"
+    "triggered_at_ist": "2026-12-02 12:52:41 IST"
   },
   "opening_range": {
     "start": "09:15",
     "end": "09:30",
-    "high": 129.95,
-    "low": 128.66,
-    "mid": 129.31,
-    "range": 1.29,
+    "high": 5447,
+    "low": 5397.5,
+    "mid": 5422.25,
+    "range": 49.5,
     "bars": 3
   },
-  "atr": 0.45,
+  "atr": 15.79,
   "stop": {
-    "price": 132.38,
+    "price": 5462.46,
     "rule": "strict-100-inr-cap",
-    "distance": 0.5,
-    "pct": 0.376,
+    "distance": 17.54,
+    "pct": 0.32,
     "strict_max_loss_inr": 100
   },
   "breakeven_1r_lock": {
-    "trigger_price": 133.38,
-    "new_stop_price": 133.12,
+    "trigger_price": 5497.54,
+    "new_stop_price": 5485.96,
     "note": "Covers 100% of brokerage & statutory taxes once price moves +1R"
   },
   "target_1_trail_trigger": {
-    "price": 133.88,
+    "price": 5515.08,
     "rule": "2R_lock_profit_trail",
-    "distance": 1,
+    "distance": 35.08,
     "r_multiple": 2
   },
   "target": {
-    "price": 135.03,
-    "rule": "4.3R_mandatory_400_net_excl_brokerage",
-    "distance": 2.15,
-    "pct": 1.618,
-    "r_multiple": 4.3,
+    "price": 5566.26,
+    "rule": "4.92R_mandatory_400_net_excl_brokerage",
+    "distance": 86.26,
+    "pct": 1.574,
+    "r_multiple": 4.92,
     "mandatory_net_profit_goal_inr": 400,
-    "estimated_brokerage_and_taxes_inr": 28.44
+    "estimated_brokerage_and_taxes_inr": 29.32
   },
-  "reward_risk": 4.3,
+  "reward_risk": 4.92,
   "flat_by": "15:15",
-  "summary": "CANBK.NS BUY @ ₹132.88: Strict SL ₹132.38, Target ₹135.03 (Net Target >= ₹400)."
+  "summary": "HAL.NS BUY @ ₹5480: Strict SL ₹5462.46, Target ₹5566.26 (Net Target >= ₹400)."
 }

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-11T14:32:43+05:30",
+  "as_of": "2026-12-02T12:52:31+05:30",
   "market": "INDIA_NSE_BSE",
   "timezone": "Asia/Kolkata",
   "mode": "orb",
@@ -21,13 +21,13 @@
   ],
   "universe_size": 57,
   "scanned": 57,
-  "matched": 4,
+  "matched": 1,
   "results": [
     {
-      "ticker": "CANBK.NS",
-      "name": "Canara Bank",
+      "ticker": "HAL.NS",
+      "name": "Hindustan Aeronautics",
       "exchange": "NSE",
-      "sector": "PSU Banking",
+      "sector": "Defence & Aerospace",
       "side": "BUY",
       "setups": [
         "BUY_LONG_TREND",
@@ -37,92 +37,27 @@
         "Supertrend_Bullish",
         "EMA_9_21_50_Stack"
       ],
-      "score": 128.5,
-      "historical_win_rate_pct": 74,
-      "close": 132.88,
-      "latest_close": 132.88,
-      "latest_bar_time_ist": "14:32:51 IST",
-      "change_pct": 3.73,
+      "score": 128.42,
+      "historical_win_rate_pct": 77,
+      "close": 5480,
+      "latest_close": 5480,
+      "latest_bar_time_ist": "12:52:32 IST",
+      "change_pct": 1.29,
       "rvol": 0,
-      "atr": 0.4,
+      "atr": 13.36,
       "technicals": {
-        "vwap": 131.5,
-        "ema9": 132.68,
-        "ema20": 132.53,
-        "ema50": 131.91,
-        "dma50": 121.95,
-        "dma200": 132.41,
-        "cpr_pivot": 126.47,
-        "cpr_tc": 127.28,
-        "cpr_r1": 129.82,
+        "vwap": 5429.09,
+        "ema9": 5465.62,
+        "ema20": 5449.51,
+        "ema50": 5432.3,
+        "dma50": 4863.15,
+        "dma200": 4510.17,
+        "cpr_pivot": 5362.33,
+        "cpr_tc": 5386.17,
+        "cpr_r1": 5477.67,
         "narrow_cpr": false,
         "supertrend": "BULLISH_GREEN",
-        "rsi14": 54.4,
-        "above_vwap": true,
-        "ema_stack_aligned": true,
-        "stage2_historical_uptrend": true
-      },
-      "business_news": {
-        "source": "Economic Times / Moneycontrol India",
-        "sentiment": "BULLISH",
-        "headline": "Canara Bank: Canara Bank (NSE) sees positive institutional volume flow and bullish sector breadth"
-      },
-      "levels": {
-        "or_high": 129.95,
-        "or_low": 128.66,
-        "or_mid": 129.31,
-        "stop_hint": 132.38,
-        "target_2r": 133.88,
-        "target_net_400": 135.03
-      },
-      "sizing_preview": {
-        "side": "BUY",
-        "shares": 200,
-        "stop_distance_inr": 0.5,
-        "max_loss_inr": 100,
-        "brokerage_and_taxes_inr": 28.44,
-        "shoonya_zero_brokerage_tax_inr": 9.48,
-        "gross_profit_at_target_inr": 430,
-        "net_profit_excl_brokerage_inr": 401.56
-      },
-      "data_source": "yahoo_live_nse_bse",
-      "why": "NSE High-Accuracy BUY Confluence: Stage-2 Uptrend + Above VWAP (₹131.5), RSI 54.4, RVOL 0x."
-    },
-    {
-      "ticker": "BANKBARODA.NS",
-      "name": "Bank of Baroda",
-      "exchange": "NSE",
-      "sector": "PSU Banking",
-      "side": "BUY",
-      "setups": [
-        "BUY_LONG_TREND",
-        "15m_ORB_Breakout",
-        "Session_VWAP",
-        "Stage2_200DMA_Uptrend",
-        "Supertrend_Bullish",
-        "EMA_9_21_50_Stack"
-      ],
-      "score": 127.96,
-      "historical_win_rate_pct": 76,
-      "close": 274.85,
-      "latest_close": 274.85,
-      "latest_bar_time_ist": "14:32:54 IST",
-      "change_pct": 5.71,
-      "rvol": 0,
-      "atr": 0.67,
-      "technicals": {
-        "vwap": 271.37,
-        "ema9": 274.5,
-        "ema20": 274.12,
-        "ema50": 272.26,
-        "dma50": 237.37,
-        "dma200": 262.73,
-        "cpr_pivot": 256.09,
-        "cpr_tc": 258.05,
-        "cpr_r1": 263.93,
-        "narrow_cpr": false,
-        "supertrend": "BULLISH_GREEN",
-        "rsi14": 60.9,
+        "rsi14": 72,
         "above_vwap": true,
         "ema_stack_aligned": true,
         "stage2_historical_uptrend": true
@@ -130,158 +65,28 @@
       "business_news": {
         "source": "Economic Times Markets",
         "sentiment": "NEUTRAL",
-        "headline": "<![CDATA[Punjab National Bank among 7 stocks showing White Marubozu pattern]]>"
+        "headline": "<![CDATA[HAL, SAIL among 10 PSU stocks that saw biggest rise in govt holding in Q2. How many do you own?]]>"
       },
       "levels": {
-        "or_high": 266.64,
-        "or_low": 262.33,
-        "or_mid": 264.49,
-        "stop_hint": 273.97,
-        "target_2r": 276.61,
-        "target_net_400": 278.7
+        "or_high": 5447,
+        "or_low": 5397.5,
+        "or_mid": 5422.25,
+        "stop_hint": 5462.46,
+        "target_2r": 5515.08,
+        "target_net_400": 5566.26
       },
       "sizing_preview": {
         "side": "BUY",
-        "shares": 113,
-        "stop_distance_inr": 0.88,
-        "max_loss_inr": 99.44,
-        "brokerage_and_taxes_inr": 33.18,
-        "shoonya_zero_brokerage_tax_inr": 11.06,
-        "gross_profit_at_target_inr": 435.05,
-        "net_profit_excl_brokerage_inr": 401.87
+        "shares": 5,
+        "stop_distance_inr": 17.54,
+        "max_loss_inr": 87.7,
+        "brokerage_and_taxes_inr": 29.32,
+        "shoonya_zero_brokerage_tax_inr": 9.78,
+        "gross_profit_at_target_inr": 431.3,
+        "net_profit_excl_brokerage_inr": 401.98
       },
       "data_source": "yahoo_live_nse_bse",
-      "why": "NSE High-Accuracy BUY Confluence: Stage-2 Uptrend + Above VWAP (₹271.37), RSI 60.9, RVOL 0x."
-    },
-    {
-      "ticker": "PNB.NS",
-      "name": "Punjab National Bank",
-      "exchange": "NSE",
-      "sector": "PSU Banking",
-      "side": "BUY",
-      "setups": [
-        "BUY_LONG_TREND",
-        "15m_ORB_Breakout",
-        "Session_VWAP",
-        "Stage2_200DMA_Uptrend",
-        "Supertrend_Bullish",
-        "EMA_9_21_50_Stack"
-      ],
-      "score": 126.21,
-      "historical_win_rate_pct": 73,
-      "close": 138.05,
-      "latest_close": 138.05,
-      "latest_bar_time_ist": "14:32:51 IST",
-      "change_pct": 4.45,
-      "rvol": 0,
-      "atr": 0.39,
-      "technicals": {
-        "vwap": 136.79,
-        "ema9": 137.77,
-        "ema20": 137.6,
-        "ema50": 136.97,
-        "dma50": 118.29,
-        "dma200": 114.18,
-        "cpr_pivot": 130.22,
-        "cpr_tc": 131.2,
-        "cpr_r1": 134.41,
-        "narrow_cpr": false,
-        "supertrend": "BULLISH_GREEN",
-        "rsi14": 69,
-        "above_vwap": true,
-        "ema_stack_aligned": true,
-        "stage2_historical_uptrend": true
-      },
-      "business_news": {
-        "source": "Economic Times Markets",
-        "sentiment": "NEUTRAL",
-        "headline": "<![CDATA[Punjab National Bank among 7 stocks showing White Marubozu pattern]]>"
-      },
-      "levels": {
-        "or_high": 135.29,
-        "or_low": 132.84,
-        "or_mid": 134.06,
-        "stop_hint": 137.55,
-        "target_2r": 139.05,
-        "target_net_400": 140.21
-      },
-      "sizing_preview": {
-        "side": "BUY",
-        "shares": 200,
-        "stop_distance_inr": 0.5,
-        "max_loss_inr": 100,
-        "brokerage_and_taxes_inr": 29.54,
-        "shoonya_zero_brokerage_tax_inr": 9.85,
-        "gross_profit_at_target_inr": 432,
-        "net_profit_excl_brokerage_inr": 402.46
-      },
-      "data_source": "yahoo_live_nse_bse",
-      "why": "NSE High-Accuracy BUY Confluence: Stage-2 Uptrend + Above VWAP (₹136.79), RSI 69, RVOL 0x."
-    },
-    {
-      "ticker": "BHEL.NS",
-      "name": "Bharat Heavy Electricals",
-      "exchange": "NSE",
-      "sector": "Power Equipment",
-      "side": "BUY",
-      "setups": [
-        "BUY_LONG_TREND",
-        "15m_ORB_Breakout",
-        "Session_VWAP",
-        "Stage2_200DMA_Uptrend",
-        "Supertrend_Bullish",
-        "EMA_9_21_50_Stack"
-      ],
-      "score": 123.9,
-      "historical_win_rate_pct": 74,
-      "close": 433.2,
-      "latest_close": 433.2,
-      "latest_bar_time_ist": "14:32:53 IST",
-      "change_pct": 2.42,
-      "rvol": 0,
-      "atr": 0.78,
-      "technicals": {
-        "vwap": 431.34,
-        "ema9": 432.01,
-        "ema20": 431.68,
-        "ema50": 430.73,
-        "dma50": 422.64,
-        "dma200": 364.43,
-        "cpr_pivot": 421.08,
-        "cpr_tc": 422.02,
-        "cpr_r1": 427.67,
-        "narrow_cpr": false,
-        "supertrend": "BULLISH_GREEN",
-        "rsi14": 60.8,
-        "above_vwap": true,
-        "ema_stack_aligned": true,
-        "stage2_historical_uptrend": true
-      },
-      "business_news": {
-        "source": "Economic Times / Moneycontrol India",
-        "sentiment": "BULLISH",
-        "headline": "Bharat Heavy Electricals: Bharat Heavy Electricals (NSE) sees positive institutional volume flow and bullish sector breadth"
-      },
-      "levels": {
-        "or_high": 433,
-        "or_low": 425.8,
-        "or_mid": 429.4,
-        "stop_hint": 431.81,
-        "target_2r": 435.98,
-        "target_net_400": 439.32
-      },
-      "sizing_preview": {
-        "side": "BUY",
-        "shares": 71,
-        "stop_distance_inr": 1.39,
-        "max_loss_inr": 98.69,
-        "brokerage_and_taxes_inr": 32.86,
-        "shoonya_zero_brokerage_tax_inr": 10.95,
-        "gross_profit_at_target_inr": 434.52,
-        "net_profit_excl_brokerage_inr": 401.66
-      },
-      "data_source": "yahoo_live_nse_bse",
-      "why": "NSE High-Accuracy BUY Confluence: Stage-2 Uptrend + Above VWAP (₹431.34), RSI 60.8, RVOL 0x."
+      "why": "NSE High-Accuracy BUY Confluence: Stage-2 Uptrend + Above VWAP (₹5429.09), RSI 72, RVOL 0x."
     }
   ]
 }
