@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-04T10:41:53+05:30",
+  "generated_at": "2026-12-04T10:43:28+05:30",
   "account_budget_inr": 20000,
   "current_week_start": "2026-11-30",
   "current_week_friday": "2026-12-04",
   "summary_totals": {
     "today_date": "2026-12-04",
-    "today_closed_count": 0,
-    "today_gross_pnl_inr": 0,
-    "today_brokerage_and_taxes_inr": 0,
-    "today_net_pnl_excl_brokerage_inr": 0,
+    "today_closed_count": 1,
+    "today_gross_pnl_inr": 22.8,
+    "today_brokerage_and_taxes_inr": 16.95,
+    "today_net_pnl_excl_brokerage_inr": 5.85,
     "current_week_start": "2026-11-30",
     "current_week_friday": "2026-12-04",
-    "current_week_closed_count": 1,
-    "current_week_gross_pnl_inr": -87.7,
-    "current_week_brokerage_and_taxes_inr": 28.98,
-    "current_week_net_pnl_excl_brokerage_inr": -116.68,
-    "active_trades_count": 1
+    "current_week_closed_count": 2,
+    "current_week_gross_pnl_inr": -64.9,
+    "current_week_brokerage_and_taxes_inr": 45.93,
+    "current_week_net_pnl_excl_brokerage_inr": -110.83,
+    "active_trades_count": 0
   },
   "weeks": [
     {
@@ -25,23 +25,23 @@
       "weekly_target_net_inr": 2000,
       "trading_days_active": 2,
       "total_trades": 2,
-      "closed_trades": 1,
-      "open_trades": 1,
-      "wins": 0,
+      "closed_trades": 2,
+      "open_trades": 0,
+      "wins": 1,
       "losses": 1,
-      "win_rate_pct": 0,
-      "realized_gross_pnl_inr": -87.7,
-      "realized_brokerage_and_taxes_inr": 28.98,
-      "realized_net_pnl_excl_brokerage_inr": -116.68,
+      "win_rate_pct": 50,
+      "realized_gross_pnl_inr": -64.9,
+      "realized_brokerage_and_taxes_inr": 45.93,
+      "realized_net_pnl_excl_brokerage_inr": -110.83,
       "days": [
         {
           "date": "2026-12-04",
           "total_trades": 1,
-          "open_trades": 1,
-          "closed_trades": 0,
-          "realized_gross_pnl_inr": 0,
-          "realized_brokerage_and_taxes_inr": 0,
-          "realized_net_pnl_excl_brokerage_inr": 0
+          "open_trades": 0,
+          "closed_trades": 1,
+          "realized_gross_pnl_inr": 22.8,
+          "realized_brokerage_and_taxes_inr": 16.95,
+          "realized_net_pnl_excl_brokerage_inr": 5.85
         },
         {
           "date": "2026-12-03",
