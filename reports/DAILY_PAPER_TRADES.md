@@ -1,13 +1,18 @@
-# Daily Trade Report — 2026-12-02
+# Daily Trade Report — 2026-12-04
 **Week:** 2026-11-30 (Mon) to 2026-12-04 (Fri) | **Capital:** ₹20,000
 
 ## Day Summary (Strictly This Date Only)
-- **Daily Profit / Loss (Excl. Brokerage & Taxes):** **-₹116.68**
-- **Daily Gross P&L:** -₹87.70
-- **Total Brokerage & Govt Taxes (Today Only):** -₹28.98
-- **Completed Trades:** 1 (0 Wins / 1 Losses) | **Active Trades:** 0
+- **Daily Profit / Loss (Excl. Brokerage & Taxes):** **₹0.00**
+- **Daily Gross P&L:** ₹0.00
+- **Total Brokerage & Govt Taxes (Today Only):** ₹0.00
+- **Completed Trades:** 0 (0 Wins / 0 Losses) | **Active Trades:** 1
+
+## Active Trade
+| Stock | Side | Qty | Entry Date & Time (IST) | Entry Price | Live Price | Stop Loss | Target | Live P&L (Excl. Brokerage) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **BANKBARODA.NS** (NSE) | BUY | 57 | 2026-12-04 10:20:01 IST | ₹280.15 | ₹280.15 | ₹278.4 | ₹287.5 | **-₹17.21** |
 
 ## Completed Trades
 | Stock | Side | Qty | Entry Date & Time (IST) | Entry ₹ | Exit Date & Time (IST) | Exit ₹ | Brokerage & Tax ₹ | Net P&L (Excl. Brokerage) | Reason |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **HAL.NS** (NSE) | BUY | 5 | 2026-12-02 12:52:41 IST | ₹5480 | 2026-12-02 13:07:18 IST | ₹5462.46 | -₹28.98 | **-₹116.68** | STRICT_100_INR_STOP_LOSS_EXIT |
+| No completed trades recorded on this date | - | - | - | - | - | - | - | ₹0.00 | - |

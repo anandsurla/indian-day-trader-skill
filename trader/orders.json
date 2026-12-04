@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T12:52:41+05:30",
+  "as_of": "2026-12-04T10:20:01+05:30",
   "market": "INDIA_NSE_BSE",
   "currency": "INR",
   "budget_inr": 20000,
@@ -9,50 +9,50 @@
   "brokerage_excluded_from_profit": true,
   "strict_max_loss_per_trade_inr": 100,
   "sizing": {
-    "ticker": "HAL.NS",
+    "ticker": "BANKBARODA.NS",
     "exchange": "NSE",
-    "entry_price_inr": 5480,
-    "stop_price_inr": 5462.46,
-    "target_price_inr": 5566.26,
-    "stop_distance_inr": 17.54,
-    "target_distance_inr": 86.26,
-    "shares_by_strict_stop_loss": 5,
-    "shares_by_intraday_margin": 17,
-    "shares_selected": 5,
+    "entry_price_inr": 280.15,
+    "stop_price_inr": 278.4,
+    "target_price_inr": 287.5,
+    "stop_distance_inr": 1.75,
+    "target_distance_inr": 7.35,
+    "shares_by_strict_stop_loss": 57,
+    "shares_by_intraday_margin": 339,
+    "shares_selected": 57,
     "binding_constraint": "strict_max_loss_per_trade_100_inr",
-    "notional_value_inr": 27400,
-    "margin_used_inr": 5480,
-    "max_loss_at_stop_inr": 87.7,
-    "gross_profit_at_target_inr": 431.3,
-    "estimated_indian_taxes_and_brokerage_inr": 29.34,
-    "shoonya_zero_brokerage_taxes_inr": 9.79,
+    "notional_value_inr": 15968.55,
+    "margin_used_inr": 3193.71,
+    "max_loss_at_stop_inr": 99.75,
+    "gross_profit_at_target_inr": 418.95,
+    "estimated_indian_taxes_and_brokerage_inr": 17.21,
+    "shoonya_zero_brokerage_taxes_inr": 5.75,
     "brokerage_breakdown": {
-      "brokerage": 16.57,
-      "stt": 6.96,
-      "exchangeCharge": 1.64,
-      "sebiCharge": 0.06,
-      "gst": 3.29,
-      "stampDuty": 0.82
+      "brokerage": 9.71,
+      "stt": 4.1,
+      "exchangeCharge": 0.96,
+      "sebiCharge": 0.03,
+      "gst": 1.93,
+      "stampDuty": 0.48
     },
-    "net_profit_at_target_inr": 401.96,
-    "net_profit_with_shoonya_zero_brokerage_inr": 421.51
+    "net_profit_at_target_inr": 401.74,
+    "net_profit_with_shoonya_zero_brokerage_inr": 413.2
   },
   "orders": [
     {
-      "symbol": "HAL.NS",
+      "symbol": "BANKBARODA.NS",
       "exchange": "NSE",
       "product": "MIS",
       "side": "BUY",
-      "qty": 5,
+      "qty": 57,
       "type": "limit",
-      "limit_price": 5480,
+      "limit_price": 280.15,
       "time_in_force": "day",
       "order_class": "bracket",
       "take_profit": {
-        "limit_price": 5566.26
+        "limit_price": 287.5
       },
       "stop_loss": {
-        "stop_price": 5462.46,
+        "stop_price": 278.4,
         "strict": true
       }
     }

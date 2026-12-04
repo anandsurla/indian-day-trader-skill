@@ -1,54 +1,54 @@
 {
-  "as_of": "2026-12-02T12:52:41+05:30",
+  "as_of": "2026-12-04T10:20:01+05:30",
   "market": "INDIA_NSE_BSE",
   "exchange": "NSE",
   "currency": "INR",
-  "ticker": "HAL.NS",
+  "ticker": "BANKBARODA.NS",
   "side": "BUY",
   "entry": {
-    "price": 5480,
+    "price": 280.15,
     "source": "trader-entry",
     "rule": "6_pillar_cpr_orb_supertrend_vwap",
-    "triggered_at_ist": "2026-12-02 12:52:41 IST"
+    "triggered_at_ist": "2026-12-04 10:20:01 IST"
   },
   "opening_range": {
     "start": "09:15",
     "end": "09:30",
-    "high": 5447,
-    "low": 5397.5,
-    "mid": 5422.25,
-    "range": 49.5,
+    "high": 276.3,
+    "low": 273.8,
+    "mid": 275.05,
+    "range": 2.5,
     "bars": 3
   },
-  "atr": 15.79,
+  "atr": 1.57,
   "stop": {
-    "price": 5462.46,
+    "price": 278.4,
     "rule": "strict-100-inr-cap",
-    "distance": 17.54,
-    "pct": 0.32,
+    "distance": 1.75,
+    "pct": 0.625,
     "strict_max_loss_inr": 100
   },
   "breakeven_1r_lock": {
-    "trigger_price": 5497.54,
-    "new_stop_price": 5485.96,
+    "trigger_price": 281.9,
+    "new_stop_price": 280.55,
     "note": "Covers 100% of brokerage & statutory taxes once price moves +1R"
   },
   "target_1_trail_trigger": {
-    "price": 5515.08,
+    "price": 283.65,
     "rule": "2R_lock_profit_trail",
-    "distance": 35.08,
+    "distance": 3.5,
     "r_multiple": 2
   },
   "target": {
-    "price": 5566.26,
-    "rule": "4.92R_mandatory_400_net_excl_brokerage",
-    "distance": 86.26,
-    "pct": 1.574,
-    "r_multiple": 4.92,
+    "price": 287.5,
+    "rule": "4.2R_mandatory_400_net_excl_brokerage",
+    "distance": 7.35,
+    "pct": 2.624,
+    "r_multiple": 4.2,
     "mandatory_net_profit_goal_inr": 400,
-    "estimated_brokerage_and_taxes_inr": 29.32
+    "estimated_brokerage_and_taxes_inr": 17.18
   },
-  "reward_risk": 4.92,
+  "reward_risk": 4.2,
   "flat_by": "15:15",
-  "summary": "HAL.NS BUY @ ₹5480: Strict SL ₹5462.46, Target ₹5566.26 (Net Target >= ₹400)."
+  "summary": "BANKBARODA.NS BUY @ ₹280.15: Strict SL ₹278.4, Target ₹287.5 (Net Target >= ₹400)."
 }

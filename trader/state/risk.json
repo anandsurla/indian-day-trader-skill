@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-02T12:52:41+05:30",
-  "date": "2026-12-02",
+  "as_of": "2026-12-04T10:20:01+05:30",
+  "date": "2026-12-04",
   "market": "INDIA_NSE_BSE",
   "currency": "INR",
   "verdict": "PASS",
@@ -11,27 +11,27 @@
     "strict_max_loss_per_trade_inr": 100,
     "strict_max_daily_loss_inr": 100,
     "realized_loss_today_inr": 0,
-    "trade_risk_at_stop_inr": 87.7,
-    "net_profit_after_brokerage_inr": 401.96,
-    "reward_risk_ratio": 4.92,
+    "trade_risk_at_stop_inr": 99.75,
+    "net_profit_after_brokerage_inr": 401.74,
+    "reward_risk_ratio": 4.2,
     "paper_mode": true
   },
   "reasons": [],
   "approved_order": {
-    "symbol": "HAL.NS",
+    "symbol": "BANKBARODA.NS",
     "exchange": "NSE",
     "product": "MIS",
     "side": "BUY",
-    "qty": 5,
+    "qty": 57,
     "type": "limit",
-    "limit_price": 5480,
+    "limit_price": 280.15,
     "time_in_force": "day",
     "order_class": "bracket",
     "take_profit": {
-      "limit_price": 5566.26
+      "limit_price": 287.5
     },
     "stop_loss": {
-      "stop_price": 5462.46,
+      "stop_price": 278.4,
       "strict": true
     }
   }
