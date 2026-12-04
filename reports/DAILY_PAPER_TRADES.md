@@ -10,7 +10,7 @@
 ## Active Trade
 | Stock | Side | Qty | Entry Date & Time (IST) | Entry Price | Live Price | Stop Loss | Target | Live P&L (Excl. Brokerage) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **BANKBARODA.NS** (NSE) | BUY | 57 | 2026-12-04 10:20:01 IST | ₹280.15 | ₹280.15 | ₹278.4 | ₹287.5 | **-₹17.21** |
+| **BANKBARODA.NS** (NSE) | BUY | 57 | 2026-12-04 10:20:01 IST | ₹280.15 | ₹279.5 | ₹278.4 | ₹287.5 | **-₹53.96** |
 
 ## Completed Trades
 | Stock | Side | Qty | Entry Date & Time (IST) | Entry ₹ | Exit Date & Time (IST) | Exit ₹ | Brokerage & Tax ₹ | Net P&L (Excl. Brokerage) | Reason |
