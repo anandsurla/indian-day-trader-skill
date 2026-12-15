@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-04T10:20:01+05:30",
+  "as_of": "2026-12-15T12:40:23+05:30",
   "market": "INDIA_NSE_BSE",
   "currency": "INR",
   "budget_inr": 20000,
@@ -9,50 +9,50 @@
   "brokerage_excluded_from_profit": true,
   "strict_max_loss_per_trade_inr": 100,
   "sizing": {
-    "ticker": "BANKBARODA.NS",
+    "ticker": "RECLTD.NS",
     "exchange": "NSE",
-    "entry_price_inr": 280.15,
-    "stop_price_inr": 278.4,
-    "target_price_inr": 287.5,
-    "stop_distance_inr": 1.75,
-    "target_distance_inr": 7.35,
-    "shares_by_strict_stop_loss": 57,
-    "shares_by_intraday_margin": 339,
-    "shares_selected": 57,
+    "entry_price_inr": 284.9,
+    "stop_price_inr": 285.81,
+    "target_price_inr": 280.91,
+    "stop_distance_inr": 0.91,
+    "target_distance_inr": 3.99,
+    "shares_by_strict_stop_loss": 109,
+    "shares_by_intraday_margin": 333,
+    "shares_selected": 109,
     "binding_constraint": "strict_max_loss_per_trade_100_inr",
-    "notional_value_inr": 15968.55,
-    "margin_used_inr": 3193.71,
-    "max_loss_at_stop_inr": 99.75,
-    "gross_profit_at_target_inr": 418.95,
-    "estimated_indian_taxes_and_brokerage_inr": 17.21,
-    "shoonya_zero_brokerage_taxes_inr": 5.75,
+    "notional_value_inr": 31054.1,
+    "margin_used_inr": 6210.82,
+    "max_loss_at_stop_inr": 99.19,
+    "gross_profit_at_target_inr": 434.91,
+    "estimated_indian_taxes_and_brokerage_inr": 32.64,
+    "shoonya_zero_brokerage_taxes_inr": 10.81,
     "brokerage_breakdown": {
-      "brokerage": 9.71,
-      "stt": 4.1,
-      "exchangeCharge": 0.96,
-      "sebiCharge": 0.03,
-      "gst": 1.93,
-      "stampDuty": 0.48
+      "brokerage": 18.5,
+      "stt": 7.65,
+      "exchangeCharge": 1.83,
+      "sebiCharge": 0.06,
+      "gst": 3.67,
+      "stampDuty": 0.93
     },
-    "net_profit_at_target_inr": 401.74,
-    "net_profit_with_shoonya_zero_brokerage_inr": 413.2
+    "net_profit_at_target_inr": 402.27,
+    "net_profit_with_shoonya_zero_brokerage_inr": 424.1
   },
   "orders": [
     {
-      "symbol": "BANKBARODA.NS",
+      "symbol": "RECLTD.NS",
       "exchange": "NSE",
       "product": "MIS",
-      "side": "BUY",
-      "qty": 57,
+      "side": "SELL",
+      "qty": 109,
       "type": "limit",
-      "limit_price": 280.15,
+      "limit_price": 284.9,
       "time_in_force": "day",
       "order_class": "bracket",
       "take_profit": {
-        "limit_price": 287.5
+        "limit_price": 280.91
       },
       "stop_loss": {
-        "stop_price": 278.4,
+        "stop_price": 285.81,
         "strict": true
       }
     }

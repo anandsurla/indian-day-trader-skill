@@ -1,35 +1,35 @@
 {
-  "as_of": "2026-12-04T10:20:01+05:30",
+  "as_of": "2026-12-15T12:40:23+05:30",
   "market": "INDIA_NSE_BSE",
   "exchange": "NSE",
   "currency": "INR",
-  "ticker": "BANKBARODA.NS",
+  "ticker": "RECLTD.NS",
   "plan": {
-    "entry": 280.15,
-    "stop": 278.4,
-    "target_2r_trail": 283.65,
-    "target": 287.5,
-    "reward_risk": 4.2,
+    "entry": 284.9,
+    "stop": 285.81,
+    "target_2r_trail": 283.08,
+    "target": 280.91,
+    "reward_risk": 4.38,
     "flat_by": "15:15"
   },
   "monte_carlo": {
     "method": "intraday_block_bootstrap_with_2r_trailing_lock",
     "sims": 10000,
     "horizon_bars": 68,
-    "p_target_full_400": 0.0913,
-    "p_trail_2r_win": 0.2044,
-    "p_win_combined": 0.2957,
-    "p_stop": 0.6082,
-    "p_expired": 0.0961,
-    "expected_r": 0.23,
+    "p_target_full_400": 0.1635,
+    "p_trail_2r_win": 0.2916,
+    "p_win_combined": 0.4551,
+    "p_stop": 0.5221,
+    "p_expired": 0.0228,
+    "expected_r": 0.68,
     "close_Loop_quantiles_inr": {
-      "p10": 278.4,
-      "p25": 278.4,
-      "p50": 278.4,
-      "p75": 282.77,
-      "p90": 286.03
+      "p10": 280.91,
+      "p25": 283.53,
+      "p50": 285.81,
+      "p75": 285.81,
+      "p90": 285.81
     }
   },
-  "verdict": "marginal",
-  "summary": "10,000 NSE/BSE session replays for BANKBARODA.NS: 29.6% win rate -> Expected +0.23R per trade."
+  "verdict": "favorable",
+  "summary": "10,000 NSE/BSE session replays for RECLTD.NS: 45.5% win rate -> Expected +0.68R per trade."
 }

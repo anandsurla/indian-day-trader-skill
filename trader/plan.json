@@ -1,54 +1,54 @@
 {
-  "as_of": "2026-12-04T10:20:01+05:30",
+  "as_of": "2026-12-15T12:40:23+05:30",
   "market": "INDIA_NSE_BSE",
   "exchange": "NSE",
   "currency": "INR",
-  "ticker": "BANKBARODA.NS",
-  "side": "BUY",
+  "ticker": "RECLTD.NS",
+  "side": "SELL",
   "entry": {
-    "price": 280.15,
+    "price": 284.9,
     "source": "trader-entry",
     "rule": "6_pillar_cpr_orb_supertrend_vwap",
-    "triggered_at_ist": "2026-12-04 10:20:01 IST"
+    "triggered_at_ist": "2026-12-15 12:40:23 IST"
   },
   "opening_range": {
     "start": "09:15",
     "end": "09:30",
-    "high": 276.3,
-    "low": 273.8,
-    "mid": 275.05,
-    "range": 2.5,
+    "high": 287.2,
+    "low": 286,
+    "mid": 286.6,
+    "range": 1.2,
     "bars": 3
   },
-  "atr": 1.57,
+  "atr": 0.82,
   "stop": {
-    "price": 278.4,
+    "price": 285.81,
     "rule": "strict-100-inr-cap",
-    "distance": 1.75,
-    "pct": 0.625,
+    "distance": 0.91,
+    "pct": 0.319,
     "strict_max_loss_inr": 100
   },
   "breakeven_1r_lock": {
-    "trigger_price": 281.9,
-    "new_stop_price": 280.55,
+    "trigger_price": 283.99,
+    "new_stop_price": 284.5,
     "note": "Covers 100% of brokerage & statutory taxes once price moves +1R"
   },
   "target_1_trail_trigger": {
-    "price": 283.65,
+    "price": 283.08,
     "rule": "2R_lock_profit_trail",
-    "distance": 3.5,
+    "distance": 1.82,
     "r_multiple": 2
   },
   "target": {
-    "price": 287.5,
-    "rule": "4.2R_mandatory_400_net_excl_brokerage",
-    "distance": 7.35,
-    "pct": 2.624,
-    "r_multiple": 4.2,
+    "price": 280.91,
+    "rule": "4.38R_mandatory_400_net_excl_brokerage",
+    "distance": 3.99,
+    "pct": 1.4,
+    "r_multiple": 4.38,
     "mandatory_net_profit_goal_inr": 400,
-    "estimated_brokerage_and_taxes_inr": 17.18
+    "estimated_brokerage_and_taxes_inr": 32.66
   },
-  "reward_risk": 4.2,
+  "reward_risk": 4.38,
   "flat_by": "15:15",
-  "summary": "BANKBARODA.NS BUY @ ₹280.15: Strict SL ₹278.4, Target ₹287.5 (Net Target >= ₹400)."
+  "summary": "RECLTD.NS SELL @ ₹284.9: Strict SL ₹285.81, Target ₹280.91 (Net Target >= ₹400)."
 }

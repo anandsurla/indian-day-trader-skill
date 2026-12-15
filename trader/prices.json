@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-12-04T10:20:01+05:30",
+  "as_of": "2026-12-15T12:40:23+05:30",
   "market": "INDIA_NSE_BSE",
   "currency": "INR",
   "quotes": {
-    "BANKBARODA.NS": {
-      "price": 280.15,
+    "RECLTD.NS": {
+      "price": 284.9,
       "currency": "INR",
       "exchange": "NSE",
-      "as_of": "2026-12-04T10:20:01+05:30"
+      "as_of": "2026-12-15T12:40:23+05:30"
     }
   }
 }
