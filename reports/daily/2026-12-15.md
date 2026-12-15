@@ -10,7 +10,7 @@
 ## Active Trade
 | Stock | Side | Qty | Entry Date & Time (IST) | Entry Price | Live Price | Stop Loss | Target | Live P&L (Excl. Brokerage) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **RECLTD.NS** (NSE) | SELL | 109 | 2026-12-15 12:40:23 IST | ₹284.9 | ₹285.55 | ₹285.81 | ₹280.91 | **-₹103.82** |
+| **RECLTD.NS** (NSE) | SELL | 109 | 2026-12-15 12:40:23 IST | ₹284.9 | ₹285.5 | ₹285.81 | ₹280.91 | **-₹98.37** |
 
 ## Completed Trades
 | Stock | Side | Qty | Entry Date & Time (IST) | Entry ₹ | Exit Date & Time (IST) | Exit ₹ | Brokerage & Tax ₹ | Net P&L (Excl. Brokerage) | Reason |
