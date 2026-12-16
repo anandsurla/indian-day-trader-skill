@@ -2,17 +2,12 @@
 **Week:** 2026-12-14 (Mon) to 2026-12-18 (Fri) | **Capital:** ₹20,000
 
 ## Day Summary (Strictly This Date Only)
-- **Daily Profit / Loss (Excl. Brokerage & Taxes):** **₹0.00**
-- **Daily Gross P&L:** ₹0.00
-- **Total Brokerage & Govt Taxes (Today Only):** ₹0.00
-- **Completed Trades:** 0 (0 Wins / 0 Losses) | **Active Trades:** 1
-
-## Active Trade
-| Stock | Side | Qty | Entry Date & Time (IST) | Entry Price | Live Price | Stop Loss | Target | Live P&L (Excl. Brokerage) |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **KOTAKBANK.NS** (NSE) | BUY | 54 | 2026-12-16 10:05:24 IST | ₹519.05 | ₹521.8 | ₹519.7 | ₹527.05 | **+₹118.68** |
+- **Daily Profit / Loss (Excl. Brokerage & Taxes):** **+₹5.34**
+- **Daily Gross P&L:** +₹35.10
+- **Total Brokerage & Govt Taxes (Today Only):** -₹29.76
+- **Completed Trades:** 1 (1 Wins / 0 Losses) | **Active Trades:** 0
 
 ## Completed Trades
 | Stock | Side | Qty | Entry Date & Time (IST) | Entry ₹ | Exit Date & Time (IST) | Exit ₹ | Brokerage & Tax ₹ | Net P&L (Excl. Brokerage) | Reason |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| No completed trades recorded on this date | - | - | - | - | - | - | - | ₹0.00 | - |
+| **KOTAKBANK.NS** (NSE) | BUY | 54 | 2026-12-16 10:05:24 IST | ₹519.05 | 2026-12-16 10:06:00 IST | ₹519.7 | -₹29.76 | **+₹5.34** | TAX_FREE_BREAKEVEN_EXIT |
