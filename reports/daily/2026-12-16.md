@@ -10,7 +10,7 @@
 ## Active Trade
 | Stock | Side | Qty | Entry Date & Time (IST) | Entry Price | Live Price | Stop Loss | Target | Live P&L (Excl. Brokerage) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **KOTAKBANK.NS** (NSE) | BUY | 54 | 2026-12-16 10:05:24 IST | ₹519.05 | ₹519.5 | ₹517.23 | ₹527.05 | **-₹5.44** |
+| **KOTAKBANK.NS** (NSE) | BUY | 54 | 2026-12-16 10:05:24 IST | ₹519.05 | ₹520 | ₹517.23 | ₹527.05 | **+₹21.54** |
 
 ## Completed Trades
 | Stock | Side | Qty | Entry Date & Time (IST) | Entry ₹ | Exit Date & Time (IST) | Exit ₹ | Brokerage & Tax ₹ | Net P&L (Excl. Brokerage) | Reason |
