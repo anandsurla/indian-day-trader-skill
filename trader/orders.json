@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-15T12:40:23+05:30",
+  "as_of": "2026-12-16T10:05:24+05:30",
   "market": "INDIA_NSE_BSE",
   "currency": "INR",
   "budget_inr": 20000,
@@ -9,50 +9,50 @@
   "brokerage_excluded_from_profit": true,
   "strict_max_loss_per_trade_inr": 100,
   "sizing": {
-    "ticker": "RECLTD.NS",
+    "ticker": "KOTAKBANK.NS",
     "exchange": "NSE",
-    "entry_price_inr": 284.9,
-    "stop_price_inr": 285.81,
-    "target_price_inr": 280.91,
-    "stop_distance_inr": 0.91,
-    "target_distance_inr": 3.99,
-    "shares_by_strict_stop_loss": 109,
-    "shares_by_intraday_margin": 333,
-    "shares_selected": 109,
+    "entry_price_inr": 519.05,
+    "stop_price_inr": 517.23,
+    "target_price_inr": 527.05,
+    "stop_distance_inr": 1.82,
+    "target_distance_inr": 8,
+    "shares_by_strict_stop_loss": 54,
+    "shares_by_intraday_margin": 183,
+    "shares_selected": 54,
     "binding_constraint": "strict_max_loss_per_trade_100_inr",
-    "notional_value_inr": 31054.1,
-    "margin_used_inr": 6210.82,
-    "max_loss_at_stop_inr": 99.19,
-    "gross_profit_at_target_inr": 434.91,
-    "estimated_indian_taxes_and_brokerage_inr": 32.64,
-    "shoonya_zero_brokerage_taxes_inr": 10.81,
+    "notional_value_inr": 28028.7,
+    "margin_used_inr": 5605.74,
+    "max_loss_at_stop_inr": 98.28,
+    "gross_profit_at_target_inr": 432,
+    "estimated_indian_taxes_and_brokerage_inr": 30.01,
+    "shoonya_zero_brokerage_taxes_inr": 10.01,
     "brokerage_breakdown": {
-      "brokerage": 18.5,
-      "stt": 7.65,
-      "exchangeCharge": 1.83,
+      "brokerage": 16.95,
+      "stt": 7.12,
+      "exchangeCharge": 1.68,
       "sebiCharge": 0.06,
-      "gst": 3.67,
-      "stampDuty": 0.93
+      "gst": 3.36,
+      "stampDuty": 0.84
     },
-    "net_profit_at_target_inr": 402.27,
-    "net_profit_with_shoonya_zero_brokerage_inr": 424.1
+    "net_profit_at_target_inr": 401.99,
+    "net_profit_with_shoonya_zero_brokerage_inr": 421.99
   },
   "orders": [
     {
-      "symbol": "RECLTD.NS",
+      "symbol": "KOTAKBANK.NS",
       "exchange": "NSE",
       "product": "MIS",
-      "side": "SELL",
-      "qty": 109,
+      "side": "BUY",
+      "qty": 54,
       "type": "limit",
-      "limit_price": 284.9,
+      "limit_price": 519.05,
       "time_in_force": "day",
       "order_class": "bracket",
       "take_profit": {
-        "limit_price": 280.91
+        "limit_price": 527.05
       },
       "stop_loss": {
-        "stop_price": 285.81,
+        "stop_price": 517.23,
         "strict": true
       }
     }

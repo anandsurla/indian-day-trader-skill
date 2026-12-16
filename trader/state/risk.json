@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-15T12:40:23+05:30",
-  "date": "2026-12-15",
+  "as_of": "2026-12-16T10:05:24+05:30",
+  "date": "2026-12-16",
   "market": "INDIA_NSE_BSE",
   "currency": "INR",
   "verdict": "PASS",
@@ -11,27 +11,27 @@
     "strict_max_loss_per_trade_inr": 100,
     "strict_max_daily_loss_inr": 100,
     "realized_loss_today_inr": 0,
-    "trade_risk_at_stop_inr": 99.19,
-    "net_profit_after_brokerage_inr": 402.27,
-    "reward_risk_ratio": 4.38,
+    "trade_risk_at_stop_inr": 98.28,
+    "net_profit_after_brokerage_inr": 401.99,
+    "reward_risk_ratio": 4.4,
     "paper_mode": true
   },
   "reasons": [],
   "approved_order": {
-    "symbol": "RECLTD.NS",
+    "symbol": "KOTAKBANK.NS",
     "exchange": "NSE",
     "product": "MIS",
-    "side": "SELL",
-    "qty": 109,
+    "side": "BUY",
+    "qty": 54,
     "type": "limit",
-    "limit_price": 284.9,
+    "limit_price": 519.05,
     "time_in_force": "day",
     "order_class": "bracket",
     "take_profit": {
-      "limit_price": 280.91
+      "limit_price": 527.05
     },
     "stop_loss": {
-      "stop_price": 285.81,
+      "stop_price": 517.23,
       "strict": true
     }
   }
